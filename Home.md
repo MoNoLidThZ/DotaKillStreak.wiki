@@ -7,4 +7,4 @@ Installing from Steam Workshop
 Installing from GitHub (aka Beta version)
 
 ## Configuration
-ConVars (Server/Client)
+ConVars ([[Server|Server-ConVars]]/[[Client|Client-ConVars]])
