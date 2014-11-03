@@ -7,7 +7,7 @@ In this wiki you may find various ways to use this addon.
 [[Installing from GitHub|Installation/GitHub]] (aka Beta version)
 
 ## Gamemode-Specific Tutorials  
-[[Trouble in Terrorist Town|Gamemode/TTT]]  
+[[Trouble in Terrorist Town|Gamemode:TTT]]  
 
 ## Configuration
 ConVars ([[Server|Server-ConVars]]/[[Client|Client-ConVars]])
