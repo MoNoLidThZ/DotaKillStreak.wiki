@@ -1,5 +1,5 @@
 **spkz_dks_enabled** `Boolean` Default: 1  
-If Enabled, The addon will do nothing at all. 
+If Enabled, The addon will do nothing at all.  
 **spkz_dks_deathmatch** `Boolean` Default: 1  
 If Enabled, Fire Checking will be Disabled  
 **spkz_dks_npcs** `Boolean` Default: 1  
