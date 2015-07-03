@@ -9,5 +9,8 @@ In this wiki you may find various ways to use this addon.
 ## Gamemode-Specific Tutorials  
 [[Trouble in Terrorist Town|Gamemode:TTT]]  
 
+## API
+[[DotaKillStreak API Documentation|API]]
+
 ## Configuration
 ConVars ([[Server|ConVars:Server]]/[[Client|ConVars:Client]])
